@@ -41,7 +41,6 @@ def stage_document(source: Path) -> None:
 
     title = match.group(1)
     body = text[match.end() :]
-    body = LOCAL_DOC_LINK.sub(rewrite_local_link, body)
     if source.name == "index.md":
         body = body.replace(
             "![Pyahu Toolchain — a practical mise setup for everyday CLI tools]"
@@ -57,6 +56,7 @@ def stage_document(source: Path) -> None:
             '  <a href="/docs/profiles/">Browse profiles</a>\n'
             "</div>",
         )
+    body = LOCAL_DOC_LINK.sub(rewrite_local_link, body)
 
     draft = "draft: true\n" if source.name == "404.md" else ""
     edit_url = "https://github.com/pyahu/toolchain/edit/main/docs/" + source.name

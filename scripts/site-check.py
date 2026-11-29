@@ -20,11 +20,16 @@ class DocumentParser(HTMLParser):
         super().__init__()
         self.ids: set[str] = set()
         self.targets: list[str] = []
+        self.markdown_copies: list[str] = []
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         values = dict(attrs)
         if identifier := values.get("id"):
             self.ids.add(identifier)
+        if tag == "link" and values.get("type") == "text/markdown":
+            if values.get("rel") == "alternate" and (target := values.get("href")):
+                self.markdown_copies.append(target)
+            return
         for attribute in ("href", "src"):
             if target := values.get(attribute):
                 self.targets.append(target)
@@ -54,6 +59,11 @@ def main() -> int:
         if route.endswith("/index.html"):
             route = route.removesuffix("index.html")
         page_url = urljoin(SITE_ORIGIN, route)
+
+        for target in parser.markdown_copies:
+            copy = DIST / urlsplit(urljoin(page_url, target)).path.lstrip("/")
+            if not target.endswith(".md") or not copy.is_file():
+                failures.append(f"{route}: missing Markdown copy {target}")
 
         for target in parser.targets:
             if target.startswith(("#", "data:", "mailto:", "javascript:")):
@@ -106,6 +116,11 @@ def main() -> int:
         REDIRECTS,
         DIST / "pagefind" / "pagefind.js",
         DIST / "sitemap-index.xml",
+        DIST / "robots.txt",
+        DIST / "llms.txt",
+        DIST / "llms-full.txt",
+        DIST / "docs.md",
+        DIST / "docs" / "getting-started.md",
     ]
     failures.extend(
         f"missing required output {path.relative_to(ROOT)}"

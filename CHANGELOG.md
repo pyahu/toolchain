@@ -5,6 +5,15 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- Served every documentation page as Markdown at `<page>.md` and added `llms.txt`, `llms-full.txt` and
+  `llms-small.txt` for AI tools, with a `robots.txt` that welcomes search, AI tools and model training.
+
+### Fixed
+
+- Rendered the two buttons on the documentation home instead of their MkDocs attribute text.
+
 ## [1.1.1] - 2026-11-29
 
 ### Changed

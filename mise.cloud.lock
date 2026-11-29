@@ -83,21 +83,21 @@ url = "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_dar
 url_api = "https://api.github.com/repos/fluxcd/flux2/releases/assets/771871028"
 
 [[tools."github:pyahu/cli"]]
-version = "0.17.0"
+version = "0.18.0"
 backend = "github:pyahu/cli"
-specifiers = ["0.17.0"]
+specifiers = ["0.18.0"]
 
 [tools."github:pyahu/cli"."platforms.linux-x64"]
-checksum = "sha256:23f2d7a32e738f01922a8e5d90f8299b3371dbe3ee3ba3b8d50d1e2f5d240814"
+checksum = "sha256:d648705c3874da42ca6a2120364d55004261d6966cbb74959123bd17954aa54c"
 checksum_source = "mise-versions"
-url = "https://github.com/pyahu/cli/releases/download/v0.17.0/pyahu_Linux_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/pyahu/cli/releases/assets/805800983"
+url = "https://github.com/pyahu/cli/releases/download/v0.18.0/pyahu_Linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/pyahu/cli/releases/assets/809148649"
 
 [tools."github:pyahu/cli"."platforms.macos-arm64"]
-checksum = "sha256:d96d764ebb68442831d469c641882242b8e24d7cd08d13815ca357d5637c38ea"
+checksum = "sha256:a6c1516406950d2cec3139f270308f0ac4e269e896689b67de609b936687bad9"
 checksum_source = "mise-versions"
-url = "https://github.com/pyahu/cli/releases/download/v0.17.0/pyahu_Darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/pyahu/cli/releases/assets/805800988"
+url = "https://github.com/pyahu/cli/releases/download/v0.18.0/pyahu_Darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/pyahu/cli/releases/assets/809148653"
 
 [[tools.grpcurl]]
 version = "1.9.4"

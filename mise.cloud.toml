@@ -39,5 +39,5 @@ grpcurl = "1.9.4"
 # pyahu
 # Local dev stack on k3d (`pyahu up`), declared per repo in pyahu.yaml. Pinned to the
 # exact patch on purpose, so every machine builds the same stack. Projects from the
-# Pyahu Initializer need the version of their baseline or later (0.17.0 for v0.1-b7).
-"github:pyahu/cli" = "0.17.0"
+# Pyahu Initializer need the version of their baseline or later (0.18.0 for v0.1-b9).
+"github:pyahu/cli" = "0.18.0"

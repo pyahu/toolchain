@@ -5,6 +5,8 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-11-29
+
 ### Added
 
 - Added Google Antigravity CLI (`antigravity-cli`, binary `agy`) to the `ai` profile. It succeeds
@@ -17,11 +19,12 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 - Moved continuous deployment to Cloudflare Workers Builds and kept GitHub Actions as an independent
   content, type, build, and link validation gate.
 - Bumped stable pins and refreshed lockfiles. Majors to note: Node 24 to 26 and pnpm 11 to 12 in
-  `node`; Pyahu CLI 0.10.1 to 0.12.3 in `cloud`. Kotlin now installs from the compiler zip
+  `node`; Pyahu CLI 0.10.1 to 0.17.0 in `cloud`. Kotlin now installs from the compiler zip
   (`asset_pattern`), and `awscli` exposes its binaries through `symlink_bins`.
-- Moved the Pyahu CLI in `cloud` to 0.17.0 and Temurin in `java` to 25.0.5.1+2, the versions of the
-  Pyahu Initializer baseline v0.1-b7. Its generated `pyahu.yaml` needs CLI 0.17.0 for the ZITADEL
-  projects, Grafana LGTM and `pyahu token`.
+- Pinned the versions of the Pyahu Initializer baseline: Pyahu CLI 0.17.0, which its generated
+  `pyahu.yaml` needs for ZITADEL projects, Grafana LGTM and `pyahu token`, and Temurin 25.0.5.1+2.
+  A generated project's `mise.toml` holds only tasks and takes its tools from the `java`, `node`
+  and `cloud` profiles.
 
 ## [1.0.1] - 2026-09-12
 
@@ -63,7 +66,8 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 - Pinned workflow actions to reviewed commit SHAs and enabled private vulnerability reporting.
 - Added strict lock installation where backend artifact metadata supports it.
 
-[Unreleased]: https://github.com/pyahu/toolchain/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/pyahu/toolchain/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/pyahu/toolchain/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/pyahu/toolchain/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/pyahu/toolchain/compare/v1.0.0-rc.1...v1.0.0
 [1.0.0-rc.1]: https://github.com/pyahu/toolchain/releases/tag/v1.0.0-rc.1

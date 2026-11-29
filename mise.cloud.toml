@@ -38,6 +38,6 @@ grpcurl = "1.9.4"
 
 # pyahu
 # Local dev stack on k3d (`pyahu up`), declared per repo in pyahu.yaml. Pinned to the
-# exact patch on purpose: the repos that consume it (e.g. unilog/all) pin the same
-# version, so every machine builds the same stack.
-"github:pyahu/cli" = "0.12.3"
+# exact patch on purpose, so every machine builds the same stack. Projects from the
+# Pyahu Initializer need the version of their baseline or later (0.17.0 for v0.1-b7).
+"github:pyahu/cli" = "0.17.0"

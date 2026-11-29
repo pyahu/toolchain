@@ -19,6 +19,9 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 - Bumped stable pins and refreshed lockfiles. Majors to note: Node 24 to 26 and pnpm 11 to 12 in
   `node`; Pyahu CLI 0.10.1 to 0.12.3 in `cloud`. Kotlin now installs from the compiler zip
   (`asset_pattern`), and `awscli` exposes its binaries through `symlink_bins`.
+- Moved the Pyahu CLI in `cloud` to 0.17.0 and Temurin in `java` to 25.0.5.1+2, the versions of the
+  Pyahu Initializer baseline v0.1-b7. Its generated `pyahu.yaml` needs CLI 0.17.0 for the ZITADEL
+  projects, Grafana LGTM and `pyahu token`.
 
 ## [1.0.1] - 2026-09-12
 

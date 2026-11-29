@@ -5,6 +5,11 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- The Pyahu mark and name in the site header and footer link to pyahu.io; the product's name links to
+  this site's home.
+
 ## [1.1.2] - 2026-11-29
 
 ### Changed

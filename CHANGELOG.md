@@ -5,6 +5,14 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-11-29
+
+### Changed
+
+- Moved the Pyahu CLI in `cloud` to 0.18.0, which Pyahu Initializer baseline v0.1-b9 needs to run a
+  service in the local cluster: an image registry, ingress hosts that resolve inside the cluster and
+  the trust store in a ConfigMap.
+
 ## [1.1.0] - 2026-11-29
 
 ### Added
@@ -66,7 +74,8 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 - Pinned workflow actions to reviewed commit SHAs and enabled private vulnerability reporting.
 - Added strict lock installation where backend artifact metadata supports it.
 
-[Unreleased]: https://github.com/pyahu/toolchain/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/pyahu/toolchain/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/pyahu/toolchain/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/pyahu/toolchain/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/pyahu/toolchain/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/pyahu/toolchain/compare/v1.0.0-rc.1...v1.0.0

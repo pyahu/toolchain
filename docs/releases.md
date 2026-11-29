@@ -26,7 +26,7 @@ The recommended distribution is a Git checkout at a release tag. Keep the direct
 creates symlinks to files inside it.
 
 ```sh
-PYAHU_TOOLCHAIN_VERSION=v1.1.1
+PYAHU_TOOLCHAIN_VERSION=v1.1.2
 git clone --branch "$PYAHU_TOOLCHAIN_VERSION" --depth 1 \
   https://github.com/pyahu/toolchain.git ~/.config/pyahu-toolchain
 cd ~/.config/pyahu-toolchain
@@ -38,14 +38,14 @@ tar archive and its SHA-256 file. Download both into one directory, verify and e
 run the same installer from the extracted directory:
 
 ```sh
-shasum -a 256 -c pyahu-toolchain-1.1.1.tar.gz.sha256
-tar -xzf pyahu-toolchain-1.1.1.tar.gz
+shasum -a 256 -c pyahu-toolchain-1.1.2.tar.gz.sha256
+tar -xzf pyahu-toolchain-1.1.2.tar.gz
 ```
 
 For a project that only needs the base, download both files from the same immutable tag:
 
 ```sh
-PYAHU_TOOLCHAIN_VERSION=v1.1.1
+PYAHU_TOOLCHAIN_VERSION=v1.1.2
 PYAHU_TOOLCHAIN_RAW="https://raw.githubusercontent.com/pyahu/toolchain/$PYAHU_TOOLCHAIN_VERSION"
 curl -fsSL -o mise.toml "$PYAHU_TOOLCHAIN_RAW/mise.toml"
 curl -fsSL -o mise.lock "$PYAHU_TOOLCHAIN_RAW/mise.lock"

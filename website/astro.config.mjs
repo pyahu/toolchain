@@ -50,6 +50,13 @@ export default defineConfig({
     starlight({
       title: "Pyahu Toolchain",
       description: "A curated mise setup for developer CLI tools.",
+      // The site's card when a page is shared; Starlight already sets twitter:card to summary_large_image.
+      head: [
+        { tag: "meta", attrs: { property: "og:image", content: `${site}/og.png` } },
+        { tag: "meta", attrs: { property: "og:image:width", content: "1200" } },
+        { tag: "meta", attrs: { property: "og:image:height", content: "630" } },
+        { tag: "meta", attrs: { property: "og:image:alt", content: "Pyahu Toolchain: your everyday CLI tools, one setup with optional profiles" } },
+      ],
       logo: {
         src: "./src/assets/mark.svg",
         alt: "Pyahu Toolchain",

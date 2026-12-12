@@ -88,6 +88,7 @@ is included.
 | k3d | k3s clusters in Docker | [Exact pin](https://github.com/pyahu/toolchain/blob/main/mise.cloud.toml) |
 | Helm | Kubernetes package manager | [Exact pin](https://github.com/pyahu/toolchain/blob/main/mise.cloud.toml) |
 | Telepresence | local-to-cluster development | [Exact pin](https://github.com/pyahu/toolchain/blob/main/mise.cloud.toml) |
+| Azure kubelogin | AKS sign-in plugin for kubectl (`kubelogin`) | [Exact pin](https://github.com/pyahu/toolchain/blob/main/mise.cloud.toml) |
 | Kustomize | Kubernetes configuration overlays | [Exact pin](https://github.com/pyahu/toolchain/blob/main/mise.cloud.toml) |
 | Argo CD CLI | Argo CD GitOps client | [Exact pin](https://github.com/pyahu/toolchain/blob/main/mise.cloud.toml) |
 | Flux CLI | Flux GitOps client | [Exact pin](https://github.com/pyahu/toolchain/blob/main/mise.cloud.toml) |
@@ -98,6 +99,7 @@ is included.
 | hcloud | Hetzner Cloud client | [Exact pin](https://github.com/pyahu/toolchain/blob/main/mise.cloud.toml) |
 | Terraform | infrastructure as code | [Exact pin](https://github.com/pyahu/toolchain/blob/main/mise.cloud.toml) |
 | OCI CLI | Oracle Cloud client (`oci`) | [Exact pin](https://github.com/pyahu/toolchain/blob/main/mise.cloud.toml) |
+| Azure CLI | Azure cloud client (`az`) | [Exact pin](https://github.com/pyahu/toolchain/blob/main/mise.cloud.toml) |
 | grpcurl | gRPC client | [Exact pin](https://github.com/pyahu/toolchain/blob/main/mise.cloud.toml) |
 | pgcli | PostgreSQL interactive client | [Exact pin](https://github.com/pyahu/toolchain/blob/main/mise.cloud.toml) |
 | mycli | MySQL interactive client | [Exact pin](https://github.com/pyahu/toolchain/blob/main/mise.cloud.toml) |

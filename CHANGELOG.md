@@ -5,6 +5,12 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- Added the Azure CLI (`az`) 2.94.0 and Microsoft's Azure `kubelogin` 0.2.22 to `cloud`, for AKS
+  clusters that sign in with Microsoft Entra ID. `kubelogin` comes from `aqua:Azure/kubelogin` because
+  the mise registry name `kubelogin` is an unrelated OIDC plugin.
+
 ### Changed
 
 - The Pyahu mark and name in the site header and footer link to pyahu.io; the product's name links to

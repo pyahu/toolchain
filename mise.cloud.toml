@@ -15,6 +15,7 @@ kind = "0.33.0"
 k3d = "5.9.0"
 helm = "4.3.2"
 telepresence = "2.33.3"
+"aqua:Azure/kubelogin" = "0.2.22"
 
 # gitops
 kustomize = "5.8.3"
@@ -29,6 +30,7 @@ doctl = "2.7.0"
 hcloud = "1.70.2"
 terraform = "1.17.2"
 "pipx:oci-cli" = "3.96.3"
+"pipx:azure-cli" = "2.94.0"
 
 # database clients & rpc
 grpcurl = "1.9.4"

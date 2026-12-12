@@ -343,6 +343,12 @@ purpose = "local-to-cluster development"
 rationale = "Connects local processes to cluster networks for development and debugging."
 
 [[profiles.tools]]
+key = "aqua:Azure/kubelogin"
+name = "Azure kubelogin"
+purpose = "AKS sign-in plugin for kubectl (`kubelogin`)"
+rationale = "Lets kubectl authenticate to AKS clusters that use Microsoft Entra ID. It is Microsoft's plugin, not the OIDC plugin registered in mise under the same name."
+
+[[profiles.tools]]
 key = "kustomize"
 name = "Kustomize"
 purpose = "Kubernetes configuration overlays"
@@ -401,6 +407,12 @@ key = "pipx:oci-cli"
 name = "OCI CLI"
 purpose = "Oracle Cloud client (`oci`)"
 rationale = "Supports workloads and infrastructure hosted on Oracle Cloud."
+
+[[profiles.tools]]
+key = "pipx:azure-cli"
+name = "Azure CLI"
+purpose = "Azure cloud client (`az`)"
+rationale = "Supports workloads and infrastructure hosted on Azure."
 
 [[profiles.tools]]
 key = "grpcurl"

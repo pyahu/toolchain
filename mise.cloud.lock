@@ -19,6 +19,23 @@ url = "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-da
 url_api = "https://api.github.com/repos/FiloSottile/age/releases/assets/535541897"
 provenance = "github-attestations"
 
+[[tools."aqua:Azure/kubelogin"]]
+version = "0.2.22"
+backend = "aqua:Azure/kubelogin"
+specifiers = ["0.2.22"]
+
+[tools."aqua:Azure/kubelogin"."platforms.linux-x64"]
+checksum = "sha256:716cbcb1880bca8f0e976b8917d06fcfe04de2c1e737eaaabbb26e2782330119"
+checksum_source = "mise-versions"
+url = "https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-linux-amd64.zip"
+url_api = "https://api.github.com/repos/Azure/kubelogin/releases/assets/673072154"
+
+[tools."aqua:Azure/kubelogin"."platforms.macos-arm64"]
+checksum = "sha256:b586d6409d578f2048053a6117ace47f0154f36c5beb6792c674679987a7efc8"
+checksum_source = "mise-versions"
+url = "https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-darwin-arm64.zip"
+url_api = "https://api.github.com/repos/Azure/kubelogin/releases/assets/673072140"
+
 [[tools.argocd]]
 version = "3.6.2"
 backend = "aqua:argoproj/argo-cd"
@@ -248,6 +265,11 @@ checksum = "sha256:4cbb08e209d8fff47cd60bfb6407daaf5ee699f9b9295849a1065024fac2d
 checksum_source = "mise-versions"
 url = "https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize/v5.8.3/kustomize_v5.8.3_darwin_arm64.tar.gz"
 url_api = "https://api.github.com/repos/kubernetes-sigs/kustomize/releases/assets/621661327"
+
+[[tools."pipx:azure-cli"]]
+version = "2.94.0"
+backend = "pipx:azure-cli"
+specifiers = ["2.94.0"]
 
 [[tools."pipx:mycli"]]
 version = "2.31.1"

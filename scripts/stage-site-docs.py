@@ -80,7 +80,9 @@ def main() -> int:
     ASTRO_ASSETS.mkdir(parents=True)
 
     sections = json.loads((ROOT / "website" / "sections.json").read_text())
-    summaries = {item["slug"]: item["about"] for group in sections for item in group["items"]}
+    summaries = {
+        item["slug"]: item["about"] for group in sections for item in group["items"]
+    }
     for source in sorted(SOURCE.glob("*.md")):
         stage_document(source, summaries)
 

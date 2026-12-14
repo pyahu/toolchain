@@ -47,8 +47,8 @@ macOS and runs a representative binary of each.
 - After a pin change, run `./scripts/update-locks.sh` and `mise install --locked`. Never add `mise.ai.lock`.
 - Mention changed behavior (breaking flags, renamed commands) in the change description. Notable changes go
   under `Unreleased` in `CHANGELOG.md`, which a release moves under its version.
-- A new docs page goes in `docs/`, starts with one H1, and is added to the `sections` list in
-  `website/astro.config.mjs` with a one-line summary: that list builds the sidebar and `llms.txt`. Every docs
+- A new docs page goes in `docs/`, starts with one H1, and is added to the list in
+  `website/sections.json` with a one-line summary for the page metadata, sidebar and `llms.txt`. Every docs
   page is also served as Markdown at `<path>.md`.
 
 ## Releases

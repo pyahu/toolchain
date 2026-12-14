@@ -1,0 +1,77 @@
+[
+  {
+    "label": "Start here",
+    "items": [
+      {
+        "label": "Overview",
+        "slug": "docs",
+        "about": "See which tools Pyahu Toolchain installs with mise and how stable profiles pin versions across machines."
+      },
+      {
+        "label": "Getting started",
+        "slug": "docs/getting-started",
+        "about": "Install a stable Pyahu Toolchain release with mise, verify your setup and remove it safely."
+      },
+      {
+        "label": "Choose profiles",
+        "slug": "docs/profiles",
+        "about": "Compare Pyahu Toolchain profiles, check prerequisites and combine profiles with MISE_ENV."
+      },
+      {
+        "label": "Common recipes",
+        "slug": "docs/recipes",
+        "about": "Set up a workstation or pin the base tools in one repository with these mise commands."
+      }
+    ]
+  },
+  {
+    "label": "Help",
+    "items": [
+      {
+        "label": "Troubleshooting",
+        "slug": "docs/troubleshooting",
+        "about": "Fix missing tools in PATH, profile conflicts and unexpected versions, or roll back an update."
+      },
+      {
+        "label": "FAQ",
+        "slug": "docs/faq",
+        "about": "Find answers about project overrides, AI tools, security and Windows support in Pyahu Toolchain."
+      }
+    ]
+  },
+  {
+    "label": "Reference",
+    "items": [
+      {
+        "label": "Tool catalog",
+        "slug": "docs/catalog",
+        "about": "Browse CLI tools by mise profile and check what each tool does and which version it installs."
+      },
+      {
+        "label": "Platform support",
+        "slug": "docs/support",
+        "about": "Check which platforms Pyahu Toolchain supports and what CI tests on Linux and macOS."
+      },
+      {
+        "label": "Releases and upgrades",
+        "slug": "docs/releases",
+        "about": "Install a specific Pyahu Toolchain release, upgrade to a newer version or roll back."
+      },
+      {
+        "label": "Update policy",
+        "slug": "docs/updates",
+        "about": "Learn how stable and rolling profiles handle routine updates and urgent fixes."
+      }
+    ]
+  },
+  {
+    "label": "Project",
+    "items": [
+      {
+        "label": "Sharing kit",
+        "slug": "docs/launch",
+        "about": "Find project facts and examples for introducing Pyahu Toolchain to your team."
+      }
+    ]
+  }
+]

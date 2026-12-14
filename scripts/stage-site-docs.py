@@ -29,7 +29,7 @@ def rewrite_local_link(match: re.Match[str]) -> str:
     return f"]({route}{fragment})"
 
 
-def stage_document(source: Path) -> None:
+def stage_document(source: Path, summaries: dict[str, str]) -> None:
     text = source.read_text()
     if source.name == "catalog.md":
         text = replace_block(
@@ -59,9 +59,11 @@ def stage_document(source: Path) -> None:
     body = LOCAL_DOC_LINK.sub(rewrite_local_link, body)
 
     draft = "draft: true\n" if source.name == "404.md" else ""
+    slug = "docs" if source.stem == "index" else f"docs/{source.stem}"
+    description = "" if draft else f"description: {json.dumps(summaries[slug])}\n"
     edit_url = "https://github.com/pyahu/toolchain/edit/main/docs/" + source.name
     frontmatter = (
-        f"---\ntitle: {json.dumps(title)}\n"
+        f"---\ntitle: {json.dumps(title)}\n{description}"
         f"editUrl: {json.dumps(edit_url)}\n{draft}---\n\n"
     )
     target = (
@@ -77,8 +79,10 @@ def main() -> int:
     CONTENT.mkdir(parents=True)
     ASTRO_ASSETS.mkdir(parents=True)
 
+    sections = json.loads((ROOT / "website" / "sections.json").read_text())
+    summaries = {item["slug"]: item["about"] for group in sections for item in group["items"]}
     for source in sorted(SOURCE.glob("*.md")):
-        stage_document(source)
+        stage_document(source, summaries)
 
     shutil.copytree(SOURCE_ASSETS, PUBLIC_ASSETS)
     shutil.copy2(SOURCE_ASSETS / "mark.svg", ASTRO_ASSETS / "mark.svg")

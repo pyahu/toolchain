@@ -1,47 +1,14 @@
+import sections from "./sections.json" with { type: "json" };
 import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
 import starlightLlmsTxt from "starlight-llms-txt";
 
 const site = "https://toolchain.pyahu.io";
 
-// The docs pages in menu order. The sidebar and llms.txt both come from this list, and llms.txt links each page
-// to its Markdown copy (src/pages/[...slug].md.ts).
-const sections = [
-  {
-    label: "Start here",
-    items: [
-      { label: "Overview", slug: "docs", about: "what the toolchain installs and what you can rely on" },
-      { label: "Getting started", slug: "docs/getting-started", about: "install a stable release as a global mise setup, verify it and uninstall it" },
-      { label: "Choose profiles", slug: "docs/profiles", about: "what each profile adds, its prerequisites and how to combine profiles in `MISE_ENV`" },
-      { label: "Common recipes", slug: "docs/recipes", about: "ready commands for common setups, including the base tools in one repository" }
-    ]
-  },
-  {
-    label: "Help",
-    items: [
-      { label: "Troubleshooting", slug: "docs/troubleshooting", about: "a tool not on `PATH`, a missing profile, a conflict, the wrong version, rollback" },
-      { label: "FAQ", slug: "docs/faq", about: "short answers on scope, overrides, AI tools, security and Windows" }
-    ]
-  },
-  {
-    label: "Reference",
-    items: [
-      { label: "Tool catalog", slug: "docs/catalog", about: "every tool by profile, with its purpose and pinned version" },
-      { label: "Platform support", slug: "docs/support", about: "what CI checks, the supported platforms and what is outside the guarantee" },
-      { label: "Releases and upgrades", slug: "docs/releases", about: "versioning, immutable installs, upgrade, rollback and the release process" },
-      { label: "Update policy", slug: "docs/updates", about: "stable and rolling channels, routine and emergency updates" }
-    ]
-  },
-  {
-    label: "Project",
-    items: [{ label: "Sharing kit", slug: "docs/launch", about: "ready copy and facts for maintainers who present the project" }]
-  }
-];
-
 const pageLinks = sections.flatMap((s) => [
   `**${s.label}**`,
   "",
-  ...s.items.map((i) => `- [${i.label}](${site}/${i.slug}.md): ${i.about}.`),
+  ...s.items.map((i) => `- [${i.label}](${site}/${i.slug}.md): ${i.about}`),
   ""
 ]);
 export default defineConfig({

@@ -1,4 +1,4 @@
-# Pyahu Toolchain
+# Set up tools with mise
 
 Pyahu Toolchain groups command-line tools into mise profiles. Every setup includes
 `rg`, `fd`, `jq` and `yq`. Add profiles for the work you do.

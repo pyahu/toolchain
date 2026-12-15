@@ -30,7 +30,7 @@ export default defineConfig({
         alt: "Pyahu Toolchain",
         replacesTitle: false
       },
-      favicon: "/assets/mark.svg",
+      favicon: "/favicon.svg",
       components: { SiteTitle: "./src/components/SiteTitle.astro" },
       customCss: ["./src/styles/starlight.css"],
       lastUpdated: true,

@@ -41,21 +41,6 @@ def stage_document(source: Path, summaries: dict[str, str]) -> None:
 
     title = match.group(1)
     body = text[match.end() :]
-    if source.name == "index.md":
-        body = body.replace(
-            "![Pyahu Toolchain — a practical mise setup for everyday CLI tools]"
-            "(assets/hero.svg){ .toolchain-hero }",
-            '<img class="toolchain-hero" src="/assets/hero.svg" '
-            'alt="Pyahu Toolchain — a practical mise setup for everyday CLI tools">',
-        )
-        body = body.replace(
-            "[Get started](getting-started.md){ .md-button .md-button--primary }\n"
-            "[Browse profiles](profiles.md){ .md-button }",
-            '<div class="toolchain-actions">\n'
-            '  <a href="/docs/getting-started/">Get started</a>\n'
-            '  <a href="/docs/profiles/">Browse profiles</a>\n'
-            "</div>",
-        )
     body = LOCAL_DOC_LINK.sub(rewrite_local_link, body)
 
     draft = "draft: true\n" if source.name == "404.md" else ""

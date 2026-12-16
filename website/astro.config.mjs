@@ -38,7 +38,7 @@ export default defineConfig({
         {
           icon: "github",
           label: "GitHub",
-          href: "https://github.com/pyahu/toolchain"
+          href: "https://github.com/pyahu/tools"
         }
       ],
       // Each docs page names its Markdown copy in the head.
@@ -54,7 +54,7 @@ export default defineConfig({
             "Read [Getting started](" + site + "/docs/getting-started.md) for a global install, or",
             "[Common recipes](" + site + "/docs/recipes.md) to pin the base tools in one repository. [Choose profiles](" + site + "/docs/profiles.md)",
             "says which profile adds which tools, and the [Tool catalog](" + site + "/docs/catalog.md) lists every tool with",
-            "its version. The site is built from `main`; a release tag of https://github.com/pyahu/toolchain is what a",
+            "its version. The site is built from `main`; a release tag of https://github.com/pyahu/tools is what a",
             "stable install uses.",
             "",
             "Each page below links to its Markdown copy, so read only the page a task needs.",

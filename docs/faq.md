@@ -30,7 +30,7 @@ the same way as stable profiles.
 
 No. Versions and installation behavior are reviewed and tested, but the project does not audit all
 upstream source code or transitive dependencies. See [Platform support](support.md) for the exact
-boundary and the [security policy](https://github.com/pyahu/toolchain/blob/main/SECURITY.md) for
+boundary and the [security policy](https://github.com/pyahu/tools/blob/main/SECURITY.md) for
 private reports.
 
 ## Can I add private tools without changing the project?
@@ -51,5 +51,5 @@ Run `./install.sh --dry-run --uninstall`, inspect the output, then run
 ## Where should I ask for help?
 
 Start with [Troubleshooting](troubleshooting.md). If the problem remains, open a
-[question](https://github.com/pyahu/toolchain/issues/new?template=question.yml) or a
-[bug report](https://github.com/pyahu/toolchain/issues/new?template=bug.yml).
+[question](https://github.com/pyahu/tools/issues/new?template=question.yml) or a
+[bug report](https://github.com/pyahu/tools/issues/new?template=bug.yml).

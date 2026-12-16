@@ -12,7 +12,7 @@ accepted change. It is a test level, not a promise that upstream tools have no b
 - Configuration, scripts, workflows, generated pages, and documentation examples pass their
   linters and consistency checks.
 
-The [current CI workflow](https://github.com/pyahu/toolchain/actions/workflows/ci.yml) shows the
+The [current CI workflow](https://github.com/pyahu/tools/actions/workflows/ci.yml) shows the
 result for `main`. Releases are created only from a green commit.
 
 ## Supported platforms
@@ -47,4 +47,4 @@ installation, but its resolved versions can change. See the [update policy](upda
 
 For setup problems, use [Troubleshooting](troubleshooting.md). Report suspected supply-chain or
 installer vulnerabilities through the private process in the
-[security policy](https://github.com/pyahu/toolchain/blob/main/SECURITY.md).
+[security policy](https://github.com/pyahu/tools/blob/main/SECURITY.md).

@@ -106,10 +106,10 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 - Pinned workflow actions to reviewed commit SHAs and enabled private vulnerability reporting.
 - Added strict lock installation where backend artifact metadata supports it.
 
-[Unreleased]: https://github.com/pyahu/toolchain/compare/v1.1.2...HEAD
-[1.1.2]: https://github.com/pyahu/toolchain/compare/v1.1.1...v1.1.2
-[1.1.1]: https://github.com/pyahu/toolchain/compare/v1.1.0...v1.1.1
-[1.1.0]: https://github.com/pyahu/toolchain/compare/v1.0.1...v1.1.0
-[1.0.1]: https://github.com/pyahu/toolchain/compare/v1.0.0...v1.0.1
-[1.0.0]: https://github.com/pyahu/toolchain/compare/v1.0.0-rc.1...v1.0.0
-[1.0.0-rc.1]: https://github.com/pyahu/toolchain/releases/tag/v1.0.0-rc.1
+[Unreleased]: https://github.com/pyahu/tools/compare/v1.1.2...HEAD
+[1.1.2]: https://github.com/pyahu/tools/compare/v1.1.1...v1.1.2
+[1.1.1]: https://github.com/pyahu/tools/compare/v1.1.0...v1.1.1
+[1.1.0]: https://github.com/pyahu/tools/compare/v1.0.1...v1.1.0
+[1.0.1]: https://github.com/pyahu/tools/compare/v1.0.0...v1.0.1
+[1.0.0]: https://github.com/pyahu/tools/compare/v1.0.0-rc.1...v1.0.0
+[1.0.0-rc.1]: https://github.com/pyahu/tools/releases/tag/v1.0.0-rc.1

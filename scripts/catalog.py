@@ -97,7 +97,7 @@ def render_catalog(profiles: list[dict], *, show_versions: bool = False) -> str:
             if not show_versions:
                 label = "latest" if profile["rolling"] else "Exact pin"
                 config_url = (
-                    "https://github.com/pyahu/toolchain/blob/main/" + profile["file"]
+                    "https://github.com/pyahu/tools/blob/main/" + profile["file"]
                 )
                 version = f"[{label}]({config_url})"
             lines.append(f"| {tool['name']} | {tool['purpose']} | {version} |")

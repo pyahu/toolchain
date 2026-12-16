@@ -11,7 +11,7 @@ tracks upstream releases under the separate policy documented in [docs/updates.m
 Do not open a public issue for a suspected vulnerability, compromised artifact, malicious upstream
 release, credential exposure, or installer behavior that could overwrite user data.
 
-Use [GitHub private vulnerability reporting](https://github.com/pyahu/toolchain/security/advisories/new).
+Use [GitHub private vulnerability reporting](https://github.com/pyahu/tools/security/advisories/new).
 Include:
 
 - the affected commit, tag, profile, tool, and platform;

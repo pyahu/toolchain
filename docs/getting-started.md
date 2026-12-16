@@ -24,7 +24,7 @@ this checkout.
 
 ```sh
 git clone --branch v1.1.2 --depth 1 \
-  https://github.com/pyahu/toolchain.git ~/.config/pyahu-toolchain
+  https://github.com/pyahu/tools.git ~/.config/pyahu-toolchain
 cd ~/.config/pyahu-toolchain
 ```
 
@@ -93,7 +93,7 @@ loads it only when selected.
 ## Update or roll back
 
 Choose a release from the
-[changelog](https://github.com/pyahu/toolchain/blob/main/CHANGELOG.md), then move the checkout to
+[changelog](https://github.com/pyahu/tools/blob/main/CHANGELOG.md), then move the checkout to
 that tag:
 
 ```sh

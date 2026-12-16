@@ -2,10 +2,10 @@
 
 ![Pyahu Tools — a practical mise setup for everyday CLI tools](docs/assets/hero.svg)
 
-[![CI](https://github.com/pyahu/toolchain/actions/workflows/ci.yml/badge.svg)](https://github.com/pyahu/toolchain/actions/workflows/ci.yml)
+[![CI](https://github.com/pyahu/tools/actions/workflows/ci.yml/badge.svg)](https://github.com/pyahu/tools/actions/workflows/ci.yml)
 [![Docs](https://img.shields.io/badge/docs-read-4051b5)](https://tools.pyahu.io/docs/)
-[![Release](https://img.shields.io/github/v/release/pyahu/toolchain)](https://github.com/pyahu/toolchain/releases/latest)
-[![License](https://img.shields.io/github/license/pyahu/toolchain)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/pyahu/tools)](https://github.com/pyahu/tools/releases/latest)
+[![License](https://img.shields.io/github/license/pyahu/tools)](LICENSE)
 
 A ready-to-use [mise](https://mise.jdx.dev) setup for developers who work across languages and
 cloud tools.
@@ -34,7 +34,7 @@ Install [mise](https://mise.jdx.dev/getting-started.html), then clone the curren
 
 ```sh
 git clone --branch v1.1.2 --depth 1 \
-  https://github.com/pyahu/toolchain.git ~/.config/pyahu-toolchain
+  https://github.com/pyahu/tools.git ~/.config/pyahu-toolchain
 cd ~/.config/pyahu-toolchain
 ```
 
@@ -119,8 +119,8 @@ Downloaded tools stay installed in mise; your global configuration no longer sel
 If you only want the four base tools in a repository, copy both files from the same immutable tag:
 
 ```sh
-curl -fsSL -o mise.toml https://raw.githubusercontent.com/pyahu/toolchain/v1.1.2/mise.toml
-curl -fsSL -o mise.lock https://raw.githubusercontent.com/pyahu/toolchain/v1.1.2/mise.lock
+curl -fsSL -o mise.toml https://raw.githubusercontent.com/pyahu/tools/v1.1.2/mise.toml
+curl -fsSL -o mise.lock https://raw.githubusercontent.com/pyahu/tools/v1.1.2/mise.lock
 mise install --locked
 ```
 
@@ -133,9 +133,9 @@ Windows is not currently supported. The [support page](docs/support.md) explains
 CI checks and where the guarantee stops.
 
 If something fails, start with [Troubleshooting](docs/troubleshooting.md). You can also
-[report a bug](https://github.com/pyahu/toolchain/issues/new?template=bug.yml),
-[suggest a tool](https://github.com/pyahu/toolchain/issues/new?template=tool-proposal.yml), or
-[ask a question](https://github.com/pyahu/toolchain/issues/new?template=question.yml).
+[report a bug](https://github.com/pyahu/tools/issues/new?template=bug.yml),
+[suggest a tool](https://github.com/pyahu/tools/issues/new?template=tool-proposal.yml), or
+[ask a question](https://github.com/pyahu/tools/issues/new?template=question.yml).
 
 ## Documentation
 
@@ -159,6 +159,6 @@ Contributions are welcome when a tool solves a real gap and fits a clear profile
 
 The project uses the [MIT License](LICENSE), follows the [Code of Conduct](CODE_OF_CONDUCT.md), and
 accepts private security reports through [GitHub Security
-Advisories](https://github.com/pyahu/toolchain/security/advisories/new).
+Advisories](https://github.com/pyahu/tools/security/advisories/new).
 
 Maintainers can use the concise copy and demo in the [sharing kit](docs/launch.md).

@@ -46,7 +46,7 @@ def stage_document(source: Path, summaries: dict[str, str]) -> None:
     draft = "draft: true\n" if source.name == "404.md" else ""
     slug = "docs" if source.stem == "index" else f"docs/{source.stem}"
     description = "" if draft else f"description: {json.dumps(summaries[slug])}\n"
-    edit_url = "https://github.com/pyahu/toolchain/edit/main/docs/" + source.name
+    edit_url = "https://github.com/pyahu/tools/edit/main/docs/" + source.name
     frontmatter = (
         f"---\ntitle: {json.dumps(title)}\n{description}"
         f"editUrl: {json.dumps(edit_url)}\n{draft}---\n\n"

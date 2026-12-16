@@ -28,12 +28,12 @@ creates symlinks to files inside it.
 ```sh
 PYAHU_TOOLCHAIN_VERSION=v1.1.2
 git clone --branch "$PYAHU_TOOLCHAIN_VERSION" --depth 1 \
-  https://github.com/pyahu/toolchain.git ~/.config/pyahu-toolchain
+  https://github.com/pyahu/tools.git ~/.config/pyahu-toolchain
 cd ~/.config/pyahu-toolchain
 ./install.sh workstation node cloud
 ```
 
-Each release on [GitHub Releases](https://github.com/pyahu/toolchain/releases) also has a project-owned
+Each release on [GitHub Releases](https://github.com/pyahu/tools/releases) also has a project-owned
 tar archive and its SHA-256 file. Download both into one directory, verify and extract the archive, then
 run the same installer from the extracted directory:
 
@@ -46,7 +46,7 @@ For a project that only needs the base, download both files from the same immuta
 
 ```sh
 PYAHU_TOOLCHAIN_VERSION=v1.1.2
-PYAHU_TOOLCHAIN_RAW="https://raw.githubusercontent.com/pyahu/toolchain/$PYAHU_TOOLCHAIN_VERSION"
+PYAHU_TOOLCHAIN_RAW="https://raw.githubusercontent.com/pyahu/tools/$PYAHU_TOOLCHAIN_VERSION"
 curl -fsSL -o mise.toml "$PYAHU_TOOLCHAIN_RAW/mise.toml"
 curl -fsSL -o mise.lock "$PYAHU_TOOLCHAIN_RAW/mise.lock"
 mise install --locked
@@ -57,7 +57,7 @@ change without the consumer selecting a new version.
 
 ## Upgrade or roll back
 
-Inspect the [changelog](https://github.com/pyahu/toolchain/blob/main/CHANGELOG.md) and select a
+Inspect the [changelog](https://github.com/pyahu/tools/blob/main/CHANGELOG.md) and select a
 release. In a versioned checkout:
 
 ```sh

@@ -68,9 +68,9 @@ The exact boundaries are in [Platform support](support.md).
 ## Links to share
 
 - Documentation: <https://tools.pyahu.io/docs/>
-- Stable release: <https://github.com/pyahu/toolchain/releases/latest>
-- Repository: <https://github.com/pyahu/toolchain>
-- Bug report: <https://github.com/pyahu/toolchain/issues/new?template=bug.yml>
-- Tool proposal: <https://github.com/pyahu/toolchain/issues/new?template=tool-proposal.yml>
-- Question: <https://github.com/pyahu/toolchain/issues/new?template=question.yml>
-- Private security report: <https://github.com/pyahu/toolchain/security/advisories/new>
+- Stable release: <https://github.com/pyahu/tools/releases/latest>
+- Repository: <https://github.com/pyahu/tools>
+- Bug report: <https://github.com/pyahu/tools/issues/new?template=bug.yml>
+- Tool proposal: <https://github.com/pyahu/tools/issues/new?template=tool-proposal.yml>
+- Question: <https://github.com/pyahu/tools/issues/new?template=question.yml>
+- Private security report: <https://github.com/pyahu/tools/security/advisories/new>

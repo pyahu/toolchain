@@ -36,7 +36,7 @@ public spaces.
 
 Report abusive, harassing, or otherwise unacceptable behavior privately to the maintainer listed in
 [MAINTAINERS.md](MAINTAINERS.md). When no other private contact has been arranged, use the
-repository's [private reporting channel](https://github.com/pyahu/toolchain/security/advisories/new)
+repository's [private reporting channel](https://github.com/pyahu/tools/security/advisories/new)
 and begin the report title with `Code of Conduct`. Reports will be handled confidentially, promptly,
 and without retaliation. The maintainer will avoid conflicts of interest; if the report concerns
 the sole maintainer, the reporter may request a mutually agreed independent community reviewer.

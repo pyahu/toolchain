@@ -61,7 +61,7 @@ on both certified platforms.
 
 ## Publishing the website
 
-The site at <https://toolchain.pyahu.io> is the `toolchain` Worker on Cloudflare. `wrangler.jsonc` declares
+The site at <https://tools.pyahu.io> is the `toolchain` Worker on Cloudflare. `wrangler.jsonc` declares
 the custom domain and keeps `toolchain.terson.workers.dev` working for older links. Cloudflare Workers Builds
 deploys every push to `main` with these settings:
 

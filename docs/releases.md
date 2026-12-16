@@ -1,6 +1,6 @@
 # Releases and distribution
 
-Pyahu Toolchain uses Semantic Versioning for the behavior of this repository as a product. Upstream
+Pyahu Tools uses Semantic Versioning for the behavior of this repository as a product. Upstream
 tool versions have their own version schemes; a pin change is classified by its effect on this
 toolchain's users.
 

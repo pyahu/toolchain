@@ -11,7 +11,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "website" / "dist"
-SITE_ORIGIN = "https://toolchain.pyahu.io"
+SITE_ORIGIN = "https://tools.pyahu.io"
 REDIRECTS = DIST / "_redirects"
 
 

@@ -3,7 +3,7 @@ import type { CollectionEntry } from "astro:content";
 // Every docs page is also served as Markdown at /<id>.md, for AI tools that read a URL. The copy is the page's
 // source with its title as the first heading and a line that points to the index of every page.
 const index =
-  "> Every page of Pyahu Toolchain: https://toolchain.pyahu.io/llms.txt. " +
+  "> Every page of Pyahu Tools: https://tools.pyahu.io/llms.txt. " +
   "Every Pyahu Community project: https://pyahu.io/llms.txt.\n\n";
 
 export const hasMarkdownCopy = (entry: CollectionEntry<"docs">): boolean =>

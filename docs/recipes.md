@@ -1,6 +1,6 @@
 # Common recipes
 
-Run these examples from the Pyahu Toolchain checkout, except [Base tools in one repository](#base-tools-in-one-repository),
+Run these examples from the Pyahu Tools checkout, except [Base tools in one repository](#base-tools-in-one-repository),
 which runs in your own project. Replace the profile list with the one that fits your work.
 
 ## Minimal command-line base

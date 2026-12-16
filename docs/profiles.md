@@ -1,6 +1,6 @@
 # Choose profiles
 
-Pyahu Toolchain starts small. The base gives every installation four common tools: `rg`, `fd`,
+Pyahu Tools starts small. The base gives every installation four common tools: `rg`, `fd`,
 `jq`, and `yq`. Everything else is optional.
 
 Profiles are additive. Pick the ones that match the work you do and combine them in `MISE_ENV`.

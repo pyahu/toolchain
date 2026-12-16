@@ -1,9 +1,14 @@
 # Changelog
 
-All notable changes to Pyahu Toolchain are documented here. The project follows [Semantic
+All notable changes to Pyahu Tools are documented here. The project follows [Semantic
 Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+### Changed
+
+- Pyahu Toolchain is now Pyahu Tools. The site moved to tools.pyahu.io. Existing mise links,
+  configuration directories, release archives and commands keep their names.
 
 ### Added
 

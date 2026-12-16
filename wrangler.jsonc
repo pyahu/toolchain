@@ -2,10 +2,14 @@
   "name": "toolchain",
   "compatibility_date": "2026-09-12",
   "workers_dev": true,
+  "main": "./website/worker.mjs",
   "routes": [
+    { "pattern": "tools.pyahu.io", "custom_domain": true },
     { "pattern": "toolchain.pyahu.io", "custom_domain": true }
   ],
   "assets": {
+    "binding": "ASSETS",
+    "run_worker_first": true,
     "directory": "./website/dist",
     "not_found_handling": "404-page"
   }

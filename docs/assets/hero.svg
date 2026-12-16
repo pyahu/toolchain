@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-  <title id="title">Pyahu Toolchain</title>
+  <title id="title">Pyahu Tools</title>
   <desc id="desc">A practical mise setup for everyday developer CLI tools.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
@@ -19,7 +19,7 @@
     <path fill="#F5F7FA" d="M4 8 10 2h9a9 9 0 0 1 0 18h-6v-6h6a3 3 0 0 0 0-6ZM4 16l6-6v14l-6 6Z"/>
   </g>
 
-  <text x="192" y="122" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="58" font-weight="700">Pyahu Toolchain</text>
+  <text x="192" y="122" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="58" font-weight="700">Pyahu Tools</text>
   <rect x="72" y="180" width="470" height="5" rx="2.5" fill="url(#accent)"/>
   <text x="72" y="236" fill="#cbd5e1" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="28">A practical mise setup for everyday CLI tools.</text>
 

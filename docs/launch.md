@@ -1,31 +1,31 @@
-# Share Pyahu Toolchain
+# Share Pyahu Tools
 
 This page gives maintainers ready-to-use copy and a short demo. Keep the message concrete: what the
 project installs, how profiles work, which platforms are tested, and where the limits are.
 
 ## One sentence
 
-Pyahu Toolchain is a ready-to-use mise configuration with 70 developer CLI tools in 9 profiles. It
+Pyahu Tools is a ready-to-use mise configuration with 70 developer CLI tools in 9 profiles. It
 is tested on Linux x64 and macOS arm64.
 
 ## Short post
 
-> Pyahu Toolchain 1.0 is available. It starts with four everyday CLI tools and lets you add terminal,
+> Pyahu Tools 1.0 is available. It starts with four everyday CLI tools and lets you add terminal,
 > Java, Go, Python, Node, cloud, AI, or architecture profiles through mise. Stable profiles use exact
 > versions, and the installer can preview or remove its changes without replacing your existing mise
-> config. Get started at https://toolchain.pyahu.io/
+> config. Get started at https://tools.pyahu.io/
 
 ## Longer introduction
 
 > Keeping a useful command-line setup aligned across languages and machines often means maintaining
-> several version managers or copying a large personal config. Pyahu Toolchain takes a smaller
+> several version managers or copying a large personal config. Pyahu Tools takes a smaller
 > approach: four base tools, optional profiles, and one mise workflow.
 >
 > The stable profiles use exact reviewed versions and are installed in CI on Linux x64 and macOS
 > arm64. The installer adds separate config links, leaves an existing `config.toml` alone, supports a
 > dry-run, and can uninstall its own links. The AI profile is clearly marked as rolling rather than
 > presented as reproducible. Browse the profiles and try the versioned setup at
-> https://toolchain.pyahu.io/
+> https://tools.pyahu.io/
 
 ## Terminal walkthrough
 
@@ -67,7 +67,7 @@ The exact boundaries are in [Platform support](support.md).
 
 ## Links to share
 
-- Documentation: <https://toolchain.pyahu.io/docs/>
+- Documentation: <https://tools.pyahu.io/docs/>
 - Stable release: <https://github.com/pyahu/toolchain/releases/latest>
 - Repository: <https://github.com/pyahu/toolchain>
 - Bug report: <https://github.com/pyahu/toolchain/issues/new?template=bug.yml>

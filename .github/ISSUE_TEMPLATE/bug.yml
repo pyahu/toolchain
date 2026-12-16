@@ -6,11 +6,11 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping improve Pyahu Toolchain. Do not disclose vulnerabilities here; use SECURITY.md.
+        Thanks for helping improve Pyahu Tools. Do not disclose vulnerabilities here; use SECURITY.md.
   - type: input
     id: version
     attributes:
-      label: Toolchain version
+      label: Tools version
       description: Release tag or commit SHA. Run `git rev-parse HEAD` if unsure.
       placeholder: v1.0.0 or 0123456
     validations:

@@ -9,7 +9,7 @@ DEMO_DATA="$DEMO_ROOT/data"
 DEMO_CACHE="$DEMO_ROOT/cache"
 trap 'rm -rf "$DEMO_ROOT"' EXIT HUP INT TERM
 
-echo "== Pyahu Toolchain =="
+echo "== Pyahu Tools =="
 mise --version
 echo
 

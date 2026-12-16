@@ -1,6 +1,6 @@
 # Getting started
 
-This guide installs Pyahu Toolchain as a global mise setup. It links configuration files into your
+This guide installs Pyahu Tools as a global mise setup. It links configuration files into your
 mise directory; it does not copy tools into the repository or replace your existing `config.toml`.
 
 ## Before you begin

@@ -1,5 +1,5 @@
 #!/usr/bin/env sh
-# Pyahu Toolchain installer.
+# Pyahu Tools installer.
 #
 # Installs the base config as a mise conf.d fragment and optional profiles as
 # mise environment files. Existing user configuration is left in place.
@@ -211,7 +211,7 @@ uninstall() {
   if [ "$DRY_RUN" = 1 ]; then
     echo "Dry run complete; nothing was changed."
   else
-    echo "Pyahu Toolchain links owned by this checkout were removed."
+    echo "Pyahu Tools links owned by this checkout were removed."
   fi
 }
 

@@ -5,17 +5,17 @@
       {
         "label": "Overview",
         "slug": "docs",
-        "about": "See which tools Pyahu Toolchain installs with mise and how stable profiles pin versions across machines."
+        "about": "See which tools Pyahu Tools installs with mise and how stable profiles pin versions across machines."
       },
       {
         "label": "Getting started",
         "slug": "docs/getting-started",
-        "about": "Install a stable Pyahu Toolchain release with mise, verify your setup and remove it safely."
+        "about": "Install a stable Pyahu Tools release with mise, verify your setup and remove it safely."
       },
       {
         "label": "Choose profiles",
         "slug": "docs/profiles",
-        "about": "Compare Pyahu Toolchain profiles, check prerequisites and combine profiles with MISE_ENV."
+        "about": "Compare Pyahu Tools profiles, check prerequisites and combine profiles with MISE_ENV."
       },
       {
         "label": "Common recipes",
@@ -35,7 +35,7 @@
       {
         "label": "FAQ",
         "slug": "docs/faq",
-        "about": "Find answers about project overrides, AI tools, security and Windows support in Pyahu Toolchain."
+        "about": "Find answers about project overrides, AI tools, security and Windows support in Pyahu Tools."
       }
     ]
   },
@@ -50,12 +50,12 @@
       {
         "label": "Platform support",
         "slug": "docs/support",
-        "about": "Check which platforms Pyahu Toolchain supports and what CI tests on Linux and macOS."
+        "about": "Check which platforms Pyahu Tools supports and what CI tests on Linux and macOS."
       },
       {
         "label": "Releases and upgrades",
         "slug": "docs/releases",
-        "about": "Install a specific Pyahu Toolchain release, upgrade to a newer version or roll back."
+        "about": "Install a specific Pyahu Tools release, upgrade to a newer version or roll back."
       },
       {
         "label": "Update policy",
@@ -70,7 +70,7 @@
       {
         "label": "Sharing kit",
         "slug": "docs/launch",
-        "about": "Find project facts and examples for introducing Pyahu Toolchain to your team."
+        "about": "Find project facts and examples for introducing Pyahu Tools to your team."
       }
     ]
   }

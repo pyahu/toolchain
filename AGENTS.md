@@ -1,6 +1,6 @@
 # Working in this repository
 
-Pyahu Toolchain is a curated mise setup for developer CLI tools: a minimal base (`mise.toml`) and optional
+Pyahu Tools is a curated mise setup for developer CLI tools: a minimal base (`mise.toml`) and optional
 profiles (`mise.<profile>.toml`) stacked with `MISE_ENV`. Stable profiles use exact reviewed pins with lockfiles;
 the `ai` profile is rolling, unpinned and has no lockfile. [CONTRIBUTING.md](CONTRIBUTING.md) has the full rules.
 
@@ -11,7 +11,7 @@ the `ai` profile is rolling, unpinned and has no lockfile. [CONTRIBUTING.md](CON
 | `mise.toml`, `mise.<profile>.toml`, `mise*.lock` | The base and the profiles, with their lockfiles |
 | `catalog.toml` | Display name, purpose and rationale of every tool, by profile |
 | `install.sh`, `bin/`, `tests/` | The global installer, the kubectl plugin shims and their tests |
-| `docs/*.md` | The documentation, the source of the site at https://toolchain.pyahu.io |
+| `docs/*.md` | The documentation, the source of the site at https://tools.pyahu.io |
 | `website/` | Astro and Starlight site; `scripts/stage-site-docs.py` copies `docs/*.md` into the gitignored `website/src/content/docs/` |
 | `scripts/` | Catalog, docs and site checks, lockfile refresh, release checks and packaging |
 | `VERSION`, `CHANGELOG.md` | The release version and its notes |

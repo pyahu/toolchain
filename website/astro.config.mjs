@@ -3,7 +3,7 @@ import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
 import starlightLlmsTxt from "starlight-llms-txt";
 
-const site = "https://toolchain.pyahu.io";
+const site = "https://tools.pyahu.io";
 
 const pageLinks = sections.flatMap((s) => [
   `**${s.label}**`,
@@ -12,22 +12,22 @@ const pageLinks = sections.flatMap((s) => [
   ""
 ]);
 export default defineConfig({
-  site: "https://toolchain.pyahu.io",
+  site: "https://tools.pyahu.io",
   integrations: [
     starlight({
-      title: "Pyahu Toolchain",
+      title: "Pyahu Tools",
       description: "A curated mise setup for developer CLI tools.",
       // The site's card when a page is shared; Starlight already sets twitter:card to summary_large_image.
       head: [
-        { tag: "script", attrs: { src: "https://initializer.pyahu.io/signals-v1.js", integrity: "sha384-HMDH6Tokm836tiwsXGNZMFwBtzL/sG3DBDGUWy9Wn73QA6LpQY4644Ue7CMMgPKq", crossorigin: "anonymous", referrerpolicy: "no-referrer", defer: true } },
+        { tag: "script", attrs: { src: "https://guides.pyahu.io/signals-v2.js", integrity: "sha384-sxXH1jQcrAB3YmX0tk6DkEnCeDCfbFHY3R2JVPjX7V1ix1GCSjcngoJ6cXbGR5aQ", crossorigin: "anonymous", referrerpolicy: "no-referrer", defer: true } },
         { tag: "meta", attrs: { property: "og:image", content: `${site}/og.png` } },
         { tag: "meta", attrs: { property: "og:image:width", content: "1200" } },
         { tag: "meta", attrs: { property: "og:image:height", content: "630" } },
-        { tag: "meta", attrs: { property: "og:image:alt", content: "Pyahu Toolchain: your everyday CLI tools, one setup with optional profiles" } },
+        { tag: "meta", attrs: { property: "og:image:alt", content: "Pyahu Tools: your everyday CLI tools, one setup with optional profiles" } },
       ],
       logo: {
         src: "./src/assets/mark.svg",
-        alt: "Pyahu Toolchain",
+        alt: "Pyahu Tools",
         replacesTitle: false
       },
       favicon: "/favicon.svg",
@@ -47,7 +47,7 @@ export default defineConfig({
       plugins: [
         starlightLlmsTxt({
           description:
-            "Pyahu Toolchain is a ready-to-use mise setup for developer CLI tools: a small base (`rg`, `fd`, `jq`, " +
+            "Pyahu Tools is a ready-to-use mise setup for developer CLI tools: a small base (`rg`, `fd`, `jq`, " +
             "`yq`) and optional profiles (workstation, java, go, python, node, cloud, ai, arch) stacked with " +
             "`MISE_ENV`. Stable profiles use exact reviewed versions with lockfiles, tested on Linux and macOS.",
           details: [
@@ -63,9 +63,9 @@ export default defineConfig({
             "The rest of Pyahu Community:",
             "",
             "- [Pyahu Community](https://pyahu.io/llms.txt): every project, which one fits which task and how they connect.",
-            "- [Pyahu Initializer](https://initializer.pyahu.io/llms.txt): production guides for Spring Boot services and a generator for tested starter projects.",
+            "- [Pyahu Initializer](https://guides.pyahu.io/llms.txt): production guides for Spring Boot services and a generator for tested starter projects.",
             "- [Pyahu CLI](https://cli.pyahu.io/llms.txt): the local services a project declares in `pyahu.yaml`.",
-            "- [Open Cluster Foundation](https://ocf.pyahu.io/llms.txt): the Kubernetes foundation for production."
+            "- [Open Cluster Foundation](https://k8s.pyahu.io/llms.txt): the Kubernetes foundation for production."
           ].join("\n"),
           promote: ["docs", "docs/getting-started", "docs/profiles"],
           // The "Section titled" anchor next to each heading is noise in plain text.

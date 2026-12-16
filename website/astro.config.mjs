@@ -63,9 +63,9 @@ export default defineConfig({
             "The rest of Pyahu Community:",
             "",
             "- [Pyahu Community](https://pyahu.io/llms.txt): every project, which one fits which task and how they connect.",
-            "- [Pyahu Initializer](https://guides.pyahu.io/llms.txt): production guides for Spring Boot services and a generator for tested starter projects.",
+            "- [Pyahu Guides](https://guides.pyahu.io/llms.txt): Spring Boot, Next.js, security and Kubernetes practices with examples from Pyahu Start.",
             "- [Pyahu CLI](https://cli.pyahu.io/llms.txt): the local services a project declares in `pyahu.yaml`.",
-            "- [Open Cluster Foundation](https://k8s.pyahu.io/llms.txt): the Kubernetes foundation for production."
+            "- [Pyahu K8s](https://k8s.pyahu.io/llms.txt): review shared services for an existing or new Kubernetes cluster."
           ].join("\n"),
           promote: ["docs", "docs/getting-started", "docs/profiles"],
           // The "Section titled" anchor next to each heading is noise in plain text.
